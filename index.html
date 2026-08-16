@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Makkon Yaproq Doner — Jizzax</title>
+<meta name="description" content="Jizzaxdagi turk taomlari restorani — mangal, doner, pizza va shirinliklar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.png" alt="Makkon Yaproq Doner" class="logo-mark">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active" data-i18n="nav.home">Bosh sahifa</a></li>
+      <li><a href="menu.html" data-i18n="nav.menu">Menyu</a></li>
+      <li><a href="about.html" data-i18n="nav.about">Biz haqimizda</a></li>
+      <li><a href="contact.html" data-i18n="nav.contact">Aloqa</a></li>
+    </ul>
+    <div style="display:flex; align-items:center; gap:16px;">
+      <div class="lang-switch">
+        <button data-lang="uz" class="on">UZ</button><button data-lang="ru">RU</button><button data-lang="en">EN</button>
+      </div>
+      <a href="contact.html" class="nav-cta" data-i18n="nav.book">Bron qilish</a>
+      <button class="burger">☰</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="home.eyebrow">Jizzax · Turk oshxonasi</div>
+    <h1 data-i18n-html="home.titleHTML">Olovda pishgan,<br><em>haqiqiy</em> turk taomi.</h1>
+    <p class="lede" data-i18n="home.lede">Mangal, doner va pidedan tortib Dubay kunafesigacha — har bir taom yangi tayyorlanadi, ozoda oshxonada, ustalar tomonidan.</p>
+    <div class="hero-actions">
+      <a href="menu.html" class="btn btn-primary" data-i18n="home.btnMenu">Menyuni ko'rish</a>
+      <a href="contact.html" class="btn btn-ghost" data-i18n="home.btnContact">Manzil va aloqa</a>
+    </div>
+    <div class="hero-hours" data-i18n-html="home.hoursHTML">Ish vaqti: <strong>11:00 – 00:00</strong> &nbsp;|&nbsp; Kofe: <strong>07:00 – 00:00</strong></div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker" data-i18n="home.dishesKicker">Tavsiya etamiz</span>
+      <h2 data-i18n="home.dishesTitle">Mashhur taomlarimiz</h2>
+      <p data-i18n="home.dishesDesc">To'liq menyudan bir nechta sevimli taomlar — mangal, doner va shirinliklar.</p>
+    </div>
+    <div class="dish-grid">
+      <div class="dish-card reveal">
+        <div class="swatch" style="background-image:url('assets/dish-tomahawk.jpg'); background-size:cover; background-position:center;"></div>
+        <div class="info"><div class="dname">Tomahawk</div><div class="dprice">178 000 so'm</div></div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="swatch" style="background-image:url('assets/dish-iskander2.jpg'); background-size:cover; background-position:center;"></div>
+        <div class="info"><div class="dname">Super Iskander</div><div class="dprice">116 000 so'm</div></div>
+      </div>
+      <div class="dish-card reveal">
+        <div class="swatch" style="background-image:url('assets/dish-kunafe.jpg'); background-size:cover; background-position:center;"></div>
+        <div class="info"><div class="dname">Makkon kunafe</div><div class="dprice">60 000 so'm</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-dark">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker" data-i18n="home.trustKicker">Nega Makkon</span>
+      <h2 data-i18n="home.trustTitle">Sifat, tozalik, mehmondo'stlik.</h2>
+    </div>
+    <div class="trust-grid">
+      <div class="trust-item reveal">
+        <div class="num" data-i18n="home.t1n">01 · Sifat</div>
+        <h3 data-i18n="home.t1t">Har kuni yangi go'sht</h3>
+        <p data-i18n="home.t1d">Barcha taomlar buyurtma asosida, yangi mahsulotlardan tayyorlanadi.</p>
+      </div>
+      <div class="trust-item reveal">
+        <div class="num" data-i18n="home.t2n">02 · Tozalik</div>
+        <h3 data-i18n="home.t2t">Ozoda va tartibli oshxona</h3>
+        <p data-i18n="home.t2d">Ochiq mangal zonasi va shaffof tayyorlash jarayoni bilan mashhurmiz.</p>
+      </div>
+      <div class="trust-item reveal">
+        <div class="num" data-i18n="home.t3n">03 · Tajriba</div>
+        <h3 data-i18n="home.t3t">Original turk retseptlari</h3>
+        <p data-i18n="home.t3d">Ustalarimiz an'anaviy Turkiya oshxonasi texnikasida ishlaydi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="loc-teaser">
+      <div class="loc-card reveal">
+        <h3 data-i18n="home.locTitle">Bizni toping</h3>
+        <div class="line"><span class="k" data-i18n="home.locAddr">Manzil</span> Jizzax sh, Gulzor ko'chasi, "Universal" savdo majmuasi</div>
+        <div class="line"><span class="k" data-i18n="home.locPhone">Telefon</span> +998 97 327 00 77</div>
+        <div class="line"><span class="k" data-i18n="home.locHours">Vaqt</span> 11:00 – 00:00 (Kofe: 07:00 – 00:00)</div>
+        <div class="line"><span class="k" data-i18n="home.locInsta">Instagram</span> @makkondoneruz</div>
+        <a href="contact.html" class="btn btn-primary" style="margin-top:22px;" data-i18n="home.locCta">To'liq aloqa ma'lumotlari</a>
+      </div>
+      <div class="map-box reveal">
+        <iframe src="https://www.google.com/maps?q=4RHG%2B98H,+Jizzakh,+Jizzakh+Region,+Uzbekistan&output=embed" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/logo.png" alt="Makkon" class="logo-mark"></div>
+        <p style="max-width:34ch; font-size:14px; color:#8a9b91;" data-i18n="footer.tagline">Jizzaxdagi turk mangal, doner va shirinliklar restorani.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.pages">Sahifalar</h4>
+        <ul>
+          <li><a href="menu.html" data-i18n="nav.menu">Menyu</a></li>
+          <li><a href="about.html" data-i18n="nav.about">Biz haqimizda</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Aloqa</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.contact">Aloqa</h4>
+        <ul>
+          <li>+998 97 327 00 77</li>
+          <li>Jizzax, Gulzor ko'chasi</li>
+          <li><a href="https://www.instagram.com/makkondoneruz/" target="_blank">@makkondoneruz</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Makkon Yaproq Doner</span>
+      <span data-i18n="footer.hoursline">11:00 – 00:00 kunlik</span>
+    </div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

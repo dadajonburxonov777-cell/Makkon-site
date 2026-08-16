@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aloqa — Makkon Yaproq Doner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.png" alt="Makkon Yaproq Doner" class="logo-mark">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" data-i18n="nav.home">Bosh sahifa</a></li>
+      <li><a href="menu.html" data-i18n="nav.menu">Menyu</a></li>
+      <li><a href="about.html" data-i18n="nav.about">Biz haqimizda</a></li>
+      <li><a href="contact.html" class="active" data-i18n="nav.contact">Aloqa</a></li>
+    </ul>
+    <div style="display:flex; align-items:center; gap:16px;">
+      <div class="lang-switch"><button data-lang="uz" class="on">UZ</button><button data-lang="ru">RU</button><button data-lang="en">EN</button></div>
+      <a href="contact.html" class="nav-cta" data-i18n="nav.book">Bron qilish</a>
+      <button class="burger">☰</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" style="padding:56px 0 60px;">
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="contact.eyebrow">Biz bilan bog'laning</div>
+    <h1 style="font-size:clamp(36px,6vw,58px); max-width:16ch;" data-i18n-html="contact.titleHTML">Kutamiz sizni <em>Makkonda.</em></h1>
+    <p class="lede" data-i18n="contact.lede">Stol bron qilish, savol yoki taklif — quyidagi ma'lumotlar orqali biz bilan bog'laning.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap contact-grid">
+    <div class="contact-info reveal">
+      <div class="line"><span class="k" data-i18n="contact.kAddr">Manzil</span><span class="v" data-i18n-html="contact.vAddr">Jizzax sh, Gulzor ko'chasi<br>Mo'ljal: "Universal" savdo majmuasi</span></div>
+      <div class="line"><span class="k" data-i18n="contact.kPhone">Telefon</span><span class="v"><a href="tel:+998973270077">+998 97 327 00 77</a></span></div>
+      <div class="line"><span class="k" data-i18n="contact.kHours">Ish vaqti</span><span class="v" data-i18n-html="contact.vHours">Kofe: 07:00 – 00:00<br>Oshxona: 11:00 – 00:00</span></div>
+      <div class="line"><span class="k" data-i18n="contact.kInsta">Instagram</span><span class="v"><a href="https://www.instagram.com/makkondoneruz/" target="_blank">@makkondoneruz</a></span></div>
+      <div class="line" style="border-top:none; padding-top:26px;">
+        <div class="map-box"><iframe src="https://www.google.com/maps?q=4RHG%2B98H,+Jizzakh,+Jizzakh+Region,+Uzbekistan&output=embed" loading="lazy"></iframe></div>
+      </div>
+    </div>
+
+    <div class="form-box reveal">
+      <h3 style="font-family:var(--font-display); font-size:24px; margin:0 0 6px;" data-i18n="contact.formTitle">Xabar yuboring</h3>
+      <p style="color:#6b6455; font-size:14.5px; margin:0;" data-i18n="contact.formDesc">Bron yoki savol uchun formani to'ldiring — tez orada bog'lanamiz.</p>
+      <form>
+        <label for="name" data-i18n="contact.labelName">Ism</label>
+        <input id="name" type="text" required>
+        <label for="phone" data-i18n="contact.labelPhone">Telefon</label>
+        <input id="phone" type="tel" required>
+        <label for="msg" data-i18n="contact.labelMsg">Xabar</label>
+        <textarea id="msg" rows="4"></textarea>
+        <button type="submit" class="btn btn-primary" data-i18n="contact.btnSend">Yuborish</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/logo.png" alt="Makkon" class="logo-mark"></div>
+        <p style="max-width:34ch; font-size:14px; color:#8a9b91;" data-i18n="footer.tagline">Jizzaxdagi turk mangal, doner va shirinliklar restorani.</p>
+      </div>
+      <div><h4 data-i18n="footer.pages">Sahifalar</h4><ul><li><a href="menu.html" data-i18n="nav.menu">Menyu</a></li><li><a href="about.html" data-i18n="nav.about">Biz haqimizda</a></li><li><a href="contact.html" data-i18n="nav.contact">Aloqa</a></li></ul></div>
+      <div><h4 data-i18n="footer.contact">Aloqa</h4><ul><li>+998 97 327 00 77</li><li>Jizzax, Gulzor ko'chasi</li><li><a href="https://www.instagram.com/makkondoneruz/" target="_blank">@makkondoneruz</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Makkon Yaproq Doner</span><span data-i18n="footer.hoursline">11:00 – 00:00 kunlik</span></div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

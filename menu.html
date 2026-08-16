@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menyu — Makkon Yaproq Doner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.png" alt="Makkon Yaproq Doner" class="logo-mark">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" data-i18n="nav.home">Bosh sahifa</a></li>
+      <li><a href="menu.html" class="active" data-i18n="nav.menu">Menyu</a></li>
+      <li><a href="about.html" data-i18n="nav.about">Biz haqimizda</a></li>
+      <li><a href="contact.html" data-i18n="nav.contact">Aloqa</a></li>
+    </ul>
+    <div style="display:flex; align-items:center; gap:16px;">
+      <div class="lang-switch"><button data-lang="uz" class="on">UZ</button><button data-lang="ru">RU</button><button data-lang="en">EN</button></div>
+      <a href="contact.html" class="nav-cta" data-i18n="nav.book">Bron qilish</a>
+      <button class="burger">☰</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" style="padding:56px 0 60px;">
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="menu.eyebrow">To'liq menyu</div>
+    <h1 style="font-size:clamp(36px,6vw,58px); max-width:16ch;" data-i18n-html="menu.titleHTML">Har lazzat, <em>haqiqiy narx.</em></h1>
+    <p class="lede" data-i18n="menu.lede">Barcha narxlar so'mda. Kategoriya bo'yicha ko'rish uchun pastdagi yorliqlardan foydalaning.</p>
+  </div>
+</header>
+
+<section style="padding-top:60px;">
+  <div class="wrap">
+
+    <div class="menu-tabs">
+      <button class="menu-tab on" data-target="all" data-i18n="menu.tabAll">Barchasi</button>
+      <button class="menu-tab" data-target="kofe" data-i18n="menu.tabKofe">Kofe</button>
+      <button class="menu-tab" data-target="choy" data-i18n="menu.tabChoy">Choy</button>
+      <button class="menu-tab" data-target="mangal" data-i18n="menu.tabMangal">Mangal / Steyk</button>
+      <button class="menu-tab" data-target="doner" data-i18n="menu.tabDoner">Doner</button>
+      <button class="menu-tab" data-target="pizza" data-i18n="menu.tabPizza">Pizza / Pide</button>
+      <button class="menu-tab" data-target="shirin" data-i18n="menu.tabShirin">Shirinlik</button>
+      <button class="menu-tab" data-target="garner" data-i18n="menu.tabGarner">Garner</button>
+    </div>
+
+    <div class="menu-category" data-cat="kofe">
+      <h3 data-i18n="menu.tabKofe">Kofe</h3>
+      <div class="menu-list" data-list="kofe"></div>
+    </div>
+
+    <div class="menu-category" data-cat="choy">
+      <h3 data-i18n="menu.tabChoy">Choy</h3>
+      <div class="menu-list" data-list="choy"></div>
+    </div>
+
+    <div class="menu-category" data-cat="mangal">
+      <h3 data-i18n="menu.tabMangal">Mangal / Steyk</h3>
+      <div class="menu-list" data-list="mangal"></div>
+    </div>
+
+    <div class="menu-category" data-cat="doner">
+      <h3 data-i18n="menu.tabDoner">Doner</h3>
+      <div class="menu-list" data-list="doner"></div>
+    </div>
+
+    <div class="menu-category" data-cat="pizza">
+      <h3 data-i18n="menu.tabPizza">Pizza / Pide</h3>
+      <div class="menu-list" data-list="pizza"></div>
+    </div>
+
+    <div class="menu-category" data-cat="shirin">
+      <h3 data-i18n="menu.tabShirin">Shirinlik</h3>
+      <div class="menu-list" data-list="shirin"></div>
+    </div>
+
+    <div class="menu-category" data-cat="garner">
+      <h3 data-i18n="menu.tabGarner">Garner</h3>
+      <div class="menu-list" data-list="garner"></div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/logo.png" alt="Makkon" class="logo-mark"></div>
+        <p style="max-width:34ch; font-size:14px; color:#8a9b91;" data-i18n="footer.tagline">Jizzaxdagi turk mangal, doner va shirinliklar restorani.</p>
+      </div>
+      <div><h4 data-i18n="footer.pages">Sahifalar</h4><ul><li><a href="menu.html" data-i18n="nav.menu">Menyu</a></li><li><a href="about.html" data-i18n="nav.about">Biz haqimizda</a></li><li><a href="contact.html" data-i18n="nav.contact">Aloqa</a></li></ul></div>
+      <div><h4 data-i18n="footer.contact">Aloqa</h4><ul><li>+998 97 327 00 77</li><li>Jizzax, Gulzor ko'chasi</li><li><a href="https://www.instagram.com/makkondoneruz/" target="_blank">@makkondoneruz</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Makkon Yaproq Doner</span><span data-i18n="footer.hoursline">11:00 – 00:00 kunlik</span></div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="menu-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

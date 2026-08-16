@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biz haqimizda — Makkon Yaproq Doner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.png" alt="Makkon Yaproq Doner" class="logo-mark">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" data-i18n="nav.home">Bosh sahifa</a></li>
+      <li><a href="menu.html" data-i18n="nav.menu">Menyu</a></li>
+      <li><a href="about.html" class="active" data-i18n="nav.about">Biz haqimizda</a></li>
+      <li><a href="contact.html" data-i18n="nav.contact">Aloqa</a></li>
+    </ul>
+    <div style="display:flex; align-items:center; gap:16px;">
+      <div class="lang-switch"><button data-lang="uz" class="on">UZ</button><button data-lang="ru">RU</button><button data-lang="en">EN</button></div>
+      <a href="contact.html" class="nav-cta" data-i18n="nav.book">Bron qilish</a>
+      <button class="burger">☰</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" style="padding:56px 0 60px;">
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="about.eyebrow">Bizning hikoyamiz</div>
+    <h1 style="font-size:clamp(36px,6vw,58px); max-width:16ch;" data-i18n-html="about.titleHTML">An'ana, olov va <em>halol taom.</em></h1>
+    <p class="lede" data-i18n="about.lede">3 yildan beri Jizzaxda turk mangal madaniyatini olib kelamiz — sifat va tozalikni birinchi o'ringa qo'yib.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap split reveal">
+    <div>
+      <span class="section-head" style="margin-bottom:0;"><span class="kicker" data-i18n="about.kicker">Kim biz</span></span>
+      <h2 data-i18n="about.title">Turk oshxonasi, Jizzax ruhida</h2>
+      <p data-i18n="about.p1">Makkon Yaproq Doner — bu shunchaki doner emas, balki mangal, kebab, pide va pizzani bir joyga jamlagan to'liq turk restorani.</p>
+      <p data-i18n="about.p2">Biz uchun tozalik shior emas — bu ish tartibi. Oshxona doimiy nazoratda, mahsulotlar har kuni yangilanadi, va har bir stol xizmatdan keyin qayta tekshiriladi.</p>
+      <p data-i18n="about.p3">Kofe va choy burchagidan tortib, Dubay kunafesi va steyk taomlarigacha — menyumiz oddiy tushlikdan katta oilaviy dasturxongacha har qanday vaziyat uchun mos.</p>
+    </div>
+    <div class="gallery">
+      <div class="g"><img src="assets/gallery-1.jpg" alt="Makkon restorani — taomlar"></div>
+      <div class="g"><img src="assets/gallery-2.jpg" alt="Makkon restorani — ichki bezak"></div>
+      <div class="g"><img src="assets/gallery-3.jpg" alt="Makkon restorani — bino tashqi ko'rinishi"></div>
+      <div class="g"><img src="assets/gallery-4.jpg" alt="Makkon restorani — chiroqlar"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-dark">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker" data-i18n="about.trustKicker">Qadriyatlarimiz</span>
+      <h2 data-i18n="about.trustTitle">Har bir taomda uch narsa bor</h2>
+    </div>
+    <div class="trust-grid photo-grid">
+      <div class="trust-item trust-photo reveal" style="background-image:url('assets/trust-fire.jpg');"><div class="num" data-i18n="about.t1n">Olov</div><h3 data-i18n="about.t1t">Haqiqiy mangal</h3><p data-i18n="about.t1d">Ko'mirda pishirilgan go'sht — chinakam turk ta'mi.</p></div>
+      <div class="trust-item trust-photo reveal" style="background-image:url('assets/trust-clean.jpg');"><div class="num" data-i18n="about.t2n">Tozalik</div><h3 data-i18n="about.t2t">Shaffof oshxona</h3><p data-i18n="about.t2d">Har bir bosqich ko'rinadigan, nazorat ostida.</p></div>
+      <div class="trust-item trust-photo reveal" style="background-image:url('assets/trust-family.jpg');"><div class="num" data-i18n="about.t3n">Mehmondo'stlik</div><h3 data-i18n="about.t3t">Oilaviy muhit</h3><p data-i18n="about.t3d">Har mehmon uchun issiq va samimiy xizmat.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/logo.png" alt="Makkon" class="logo-mark"></div>
+        <p style="max-width:34ch; font-size:14px; color:#8a9b91;" data-i18n="footer.tagline">Jizzaxdagi turk mangal, doner va shirinliklar restorani.</p>
+      </div>
+      <div><h4 data-i18n="footer.pages">Sahifalar</h4><ul><li><a href="menu.html" data-i18n="nav.menu">Menyu</a></li><li><a href="about.html" data-i18n="nav.about">Biz haqimizda</a></li><li><a href="contact.html" data-i18n="nav.contact">Aloqa</a></li></ul></div>
+      <div><h4 data-i18n="footer.contact">Aloqa</h4><ul><li>+998 97 327 00 77</li><li>Jizzax, Gulzor ko'chasi</li><li><a href="https://www.instagram.com/makkondoneruz/" target="_blank">@makkondoneruz</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Makkon Yaproq Doner</span><span data-i18n="footer.hoursline">11:00 – 00:00 kunlik</span></div>
+  </div>
+</footer>
+
+<script src="translations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
